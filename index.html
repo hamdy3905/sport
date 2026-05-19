@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SportZone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚽</span>
+        <span class="logo-text">Sport<span class="logo-accent">Zone</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+        <li><a href="#courts" class="nav-link">الملاعب المتاحة</a></li>
+        <li><a href="#features" class="nav-link">العروض</a></li>
+        <li><a href="#footer" class="nav-link">تواصل معنا</a></li>
+      </ul>
+
+      <a href="#register" class="btn btn-primary nav-cta">سجل ملعبك</a>
+
+      <button class="burger" id="burger" aria-label="القائمة">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-shape shape-1"></div>
+      <div class="hero-shape shape-2"></div>
+      <div class="hero-shape shape-3"></div>
+      <div class="hero-dots"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">المنصة الرياضية الأولى في المنطقة</div>
+      <h1 class="hero-title">
+        العبها صح،<br />
+        <span class="hero-title-accent">احجز ملعبك</span><br />
+        في ثوانٍ
+      </h1>
+      <p class="hero-subtitle">
+        أكثر من 500 ملعب متاح الآن — كرة قدم، تنس، بادل، وكرة سلة.<br />
+        احجز، العب، واستمتع بلا تعقيدات.
+      </p>
+      <div class="hero-actions">
+        <a href="#courts" class="btn btn-primary btn-lg">
+          <span>احجز ملعبك الآن</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        </a>
+        <a href="#features" class="btn btn-ghost btn-lg">تعرف على المزايا</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">ملعب متاح</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">20K+</span>
+          <span class="stat-label">حجز شهرياً</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">4.9★</span>
+          <span class="stat-label">تقييم المستخدمين</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card floating">
+        <div class="hc-icon">🏟️</div>
+        <div class="hc-info">
+          <span class="hc-title">ملعب النصر — القاهرة</span>
+          <span class="hc-status available">متاح الآن</span>
+        </div>
+        <span class="hc-price">80 ج/س</span>
+      </div>
+      <div class="hero-blob">
+        <div class="blob-inner">
+          <span class="blob-emoji">⚽</span>
+        </div>
+      </div>
+      <div class="hero-card floating delay-1">
+        <div class="hc-icon">🎾</div>
+        <div class="hc-info">
+          <span class="hc-title">ملعب التنس — الجيزة</span>
+          <span class="hc-status available">متاح الآن</span>
+        </div>
+        <span class="hc-price">120 ج/س</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">لماذا SportZone؟</span>
+        <h2 class="section-title">كل ما تحتاجه في مكان واحد</h2>
+        <p class="section-subtitle">صممنا المنصة لتكون بسيطة، سريعة، وآمنة — حتى تركز على اللعب فقط.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">⚡</span>
+          </div>
+          <h3 class="feature-title">حجز فوري</h3>
+          <p class="feature-desc">احجز ملعبك في أقل من 60 ثانية. لا انتظار، لا مكالمات، لا تعقيد.</p>
+          <div class="feature-line"></div>
+        </div>
+
+        <div class="feature-card feature-card--highlight">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🔒</span>
+          </div>
+          <h3 class="feature-title">دفع آمن 100%</h3>
+          <p class="feature-desc">بوابات دفع مشفرة ومعتمدة. ادفع بثقة عبر بطاقتك أو المحفظة الإلكترونية.</p>
+          <div class="feature-line"></div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <span class="feature-icon">🎧</span>
+          </div>
+          <h3 class="feature-title">دعم فني 24/7</h3>
+          <p class="feature-desc">فريق دعم متخصص على مدار الساعة لمساعدتك في أي وقت ومن أي مكان.</p>
+          <div class="feature-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR COURTS SECTION ===== -->
+  <section class="courts" id="courts">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">الأكثر حجزاً</span>
+        <h2 class="section-title">الملاعب الشائعة</h2>
+        <p class="section-subtitle">اختر من بين أفضل الملاعب المُقيَّمة في منطقتك.</p>
+      </div>
+
+      <div class="courts-grid">
+
+        <!-- Court 1 -->
+        <div class="court-card">
+          <div class="court-img-wrap">
+            <div class="court-img court-img--football">
+              <span class="court-sport-icon">⚽</span>
+            </div>
+            <span class="court-badge">الأعلى تقييماً</span>
+          </div>
+          <div class="court-body">
+            <div class="court-meta">
+              <span class="court-type">كرة قدم</span>
+              <div class="court-stars">
+                <span class="stars">★★★★★</span>
+                <span class="rating-num">(4.9)</span>
+              </div>
+            </div>
+            <h3 class="court-name">ملعب الأبطال — مدينة نصر</h3>
+            <p class="court-loc">📍 مدينة نصر، القاهرة</p>
+            <div class="court-footer">
+              <div class="court-price"><span class="price-amount">150</span> ج / ساعة</div>
+              <a href="#" class="btn btn-primary btn-sm">تفاصيل الحجز</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Court 2 -->
+        <div class="court-card">
+          <div class="court-img-wrap">
+            <div class="court-img court-img--padel">
+              <span class="court-sport-icon">🏓</span>
+            </div>
+          </div>
+          <div class="court-body">
+            <div class="court-meta">
+              <span class="court-type">بادل</span>
+              <div class="court-stars">
+                <span class="stars">★★★★★</span>
+                <span class="rating-num">(4.8)</span>
+              </div>
+            </div>
+            <h3 class="court-name">بادل كلوب — الشيخ زايد</h3>
+            <p class="court-loc">📍 الشيخ زايد، الجيزة</p>
+            <div class="court-footer">
+              <div class="court-price"><span class="price-amount">200</span> ج / ساعة</div>
+              <a href="#" class="btn btn-primary btn-sm">تفاصيل الحجز</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Court 3 -->
+        <div class="court-card">
+          <div class="court-img-wrap">
+            <div class="court-img court-img--tennis">
+              <span class="court-sport-icon">🎾</span>
+            </div>
+          </div>
+          <div class="court-body">
+            <div class="court-meta">
+              <span class="court-type">تنس</span>
+              <div class="court-stars">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-num">(4.7)</span>
+              </div>
+            </div>
+            <h3 class="court-name">أكاديمية التنس — المعادي</h3>
+            <p class="court-loc">📍 المعادي، القاهرة</p>
+            <div class="court-footer">
+              <div class="court-price"><span class="price-amount">180</span> ج / ساعة</div>
+              <a href="#" class="btn btn-primary btn-sm">تفاصيل الحجز</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Court 4 -->
+        <div class="court-card">
+          <div class="court-img-wrap">
+            <div class="court-img court-img--basketball">
+              <span class="court-sport-icon">🏀</span>
+            </div>
+          </div>
+          <div class="court-body">
+            <div class="court-meta">
+              <span class="court-type">كرة سلة</span>
+              <div class="court-stars">
+                <span class="stars">★★★★★</span>
+                <span class="rating-num">(4.9)</span>
+              </div>
+            </div>
+            <h3 class="court-name">باسكت أرينا — التجمع الخامس</h3>
+            <p class="court-loc">📍 التجمع الخامس، القاهرة الجديدة</p>
+            <div class="court-footer">
+              <div class="court-price"><span class="price-amount">120</span> ج / ساعة</div>
+              <a href="#" class="btn btn-primary btn-sm">تفاصيل الحجز</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="courts-cta">
+        <a href="#" class="btn btn-outline">عرض جميع الملاعب ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <a href="#" class="logo logo--light">
+            <span class="logo-icon">⚽</span>
+            <span class="logo-text">Sport<span class="logo-accent">Zone</span></span>
+          </a>
+          <p class="footer-brand-desc">منصة حجز الملاعب والأنشطة الرياضية الأولى — سهلة، سريعة، وآمنة.</p>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="فيسبوك">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="انستغرام">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="تويتر">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="يوتيوب">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#121212"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#courts">الملاعب المتاحة</a></li>
+            <li><a href="#features">العروض والمزايا</a></li>
+            <li><a href="#register">سجل ملعبك</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">الرياضات</h4>
+          <ul class="footer-links">
+            <li><a href="#">كرة القدم</a></li>
+            <li><a href="#">البادل</a></li>
+            <li><a href="#">التنس</a></li>
+            <li><a href="#">كرة السلة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">تواصل معنا</h4>
+          <ul class="footer-links footer-contact">
+            <li>📧 hello@sportzone.eg</li>
+            <li>📞 01000 000 000</li>
+            <li>🕐 السبت – الخميس: 9ص – 11م</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 SportZone. جميع الحقوق محفوظة.</p>
+        <div class="footer-bottom-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
